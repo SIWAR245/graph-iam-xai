@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.test-tmp/
+pytest-cache-files-*/
+data/
+artifacts/*
+!artifacts/README.md
+.tmp-data/
+.tmp-artifacts/
+.smoke-run/
+test-generated-data/
+data_*/
+data_experiment_1
+

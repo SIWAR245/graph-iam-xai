@@ -1,0 +1,8 @@
+torch>=2.2
+torch-geometric>=2.5
+scikit-learn>=1.4
+numpy>=1.26
+pytest>=8.0
+policy-sentry==0.15.2
+pandas>=2.0
+matplotlib>=3.8
