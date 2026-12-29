@@ -1,7 +1,7 @@
 # Explainable Detection of Misconfigured AWS IAM Policies using Graph-Based XAI
 
 Master's thesis project (ISI, University of Tunis El Manar, 2025–2026).
-Author: Siwar Melliti. Supervisor: Mrs. Nihel Ben Youssef.
+Author: Siwar Melliti.
 
 A graph neural network that **flags risky AWS IAM policies** and **points to the
 exact statements behind each risk**. Both the alerts and the explanations are
